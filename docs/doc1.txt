@@ -1,0 +1,1 @@
+LangChain simplifies building LLM applications.
